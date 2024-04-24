@@ -4,7 +4,7 @@ Welcome to YannBaehrWiki!
 
 I'm Yann, 
 
-A passionate Data Scientist with a background in Remote Sensing and Satellite Imagery. I'm currently working as a Research Assistant at Chalmers University of Technology in Gothenburg, Sweden, where I focus on assessing water observation network settings using hydro-geological sub-sampling techniques.
+A passionate Data Scientist with a background in Remote Sensing, Satellite Imagery and pure mathematics. I'm currently working as a Research Assistant at Chalmers University of Technology in Gothenburg, Sweden, where I focus on assessing water observation network settings using hydro-geological sub-sampling techniques.
 
 ## [Experience](https://github.com/YannBaehr26821/YannBaehrWiki/wiki/Experience)
 **Research Assistant** - Chalmers University of Technology
