@@ -4,7 +4,7 @@
 
 Data Scientist with a background in Remote Sensing, Satellite Imagery and pure mathematics. I'm currently working as a Research Assistant at Chalmers University of Technology in Gothenburg, Sweden, where I focus on assessing water observation network settings using hydro-geological sub-sampling techniques.
 
-## [Experience](https://github.com/YannBaehr26821/YannBaehrWiki/wiki/Experience)
+# [Experience](https://github.com/YannBaehr26821/YannBaehrWiki/wiki/Experience)
 **Research Assistant** - Chalmers University of Technology
 
 
@@ -16,7 +16,7 @@ Data Scientist with a background in Remote Sensing, Satellite Imagery and pure m
 
 * Developed an auto-encoder to study the atmospheric composition of exoplanets, enhancing results over traditional PCA methods. Implemented custom loss functions and optimized learning loops using Keras and TensorFlow.
 
-## [Education](https://github.com/YannBaehr26821/YannBaehrWiki/wiki/Education)
+# [Education](https://github.com/YannBaehr26821/YannBaehrWiki/wiki/Education)
 **Master of Science 2** - Université Toulouse-III Paul Sabatier
 
 
@@ -34,8 +34,8 @@ Data Scientist with a background in Remote Sensing, Satellite Imagery and pure m
 
 **Qualities**: Autonomous, Dynamic, Meticulous, Effective.
 
-## Interests
+# Interests
 Apart from my professional endeavours, I'm deeply interested in Chinese Martial Arts, music (I'm an instrumentalist!), and magic.
 
-## Contact
+# Contact
 Feel free to reach out to me at yannbaehr.pro@gmail.com for any inquiries or collaborations.
