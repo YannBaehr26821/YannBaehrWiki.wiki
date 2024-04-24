@@ -6,7 +6,7 @@ I'm Yann, \n
 A passionate Data Scientist with a background in Remote Sensing and Satellite Imagery. I'm currently working as a Research Assistant at Chalmers University of Technology in Gothenburg, Sweden, where I focus on assessing water observation network settings using hydro-geological sub-sampling techniques.
 
 ## Experience
-Research Assistant - Chalmers University of Technology
+**Research Assistant** - Chalmers University of Technology
 Conducted research on the significance of weather stations across Sweden using Python and information theory.
 Adapted Matlab packages to Python for data analysis and optimization purposes.
 Research Internship - Université Toulouse-III Paul Sabatier and OMP-IRAP
@@ -20,11 +20,11 @@ Bachelor of Science in Mathematics - Université Toulouse-III Paul Sabatier
 Explored pure mathematics and prepared for the "agrégation" exam.
 
 ## Skills
-Technical: Proficient in Keras, TensorFlow, PyTorch, C, C++, Python, Matlab, LaTeX, Qt, and Java.
-Qualities: Autonomous, Dynamic, Meticulous, Effective.
+**Technical**: Proficient in Keras, TensorFlow, PyTorch, C, C++, Python, Matlab, LaTeX, Qt, and Java.
+**Qualities**: Autonomous, Dynamic, Meticulous, Effective.
 
 ## Interests
-Apart from my professional endeavors, I'm deeply interested in Chinese Martial Arts, music (I'm an instrumentalist!), and magic.
+Apart from my professional endeavours, I'm deeply interested in Chinese Martial Arts, music (I'm an instrumentalist!), and magic.
 
 ## Contact
 Feel free to reach out to me at yannbaehr.pro@gmail.com for any inquiries or collaborations.
