@@ -28,7 +28,7 @@ Data Scientist with a background in Remote Sensing, Satellite Imagery and pure m
 
 * Explored pure mathematics and prepared for the "agrégation" exam.
 
-## Skills
+# Skills
 **Technical**: Proficient in Keras, TensorFlow, PyTorch, C, C++, Python, Matlab, LaTeX, Qt, and Java.
 
 
