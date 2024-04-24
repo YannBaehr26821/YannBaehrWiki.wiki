@@ -39,4 +39,18 @@
 
 **Bachelor of Science in Mathematics** - Université Toulouse-III Paul Sabatier (2020 - 2021)
 
-* Explored pure mathematics and prepared for the "agrégation" exam.
+<details>
+  <summary><u>Explored pure mathematics and prepared for the "agrégation" exam</u></summary>
+  <ul>
+    <li>Algebra</li>
+    <li>Analysis</li>
+    <li>Integration</li>
+    <li>Probability</li>
+    <li>Differentials Equations</li>
+    <li>Measure Theory</li>
+    <li>Complex Analysis</li>
+    <li>Numerical Methods</li>
+    <li>Calculus</li>
+    <li>Graph Theory</li>
+  </ul>
+</details>
