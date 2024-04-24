@@ -5,13 +5,13 @@
 Data Scientist with a background in Remote Sensing, Satellite Imagery and pure mathematics. I'm currently working as a Research Assistant at Chalmers University of Technology in Gothenburg, Sweden, where I focus on assessing water observation network settings using hydro-geological sub-sampling techniques.
 
 # [Experience](https://github.com/YannBaehr26821/YannBaehrWiki/wiki/Experience)
-**Research Assistant** - Chalmers University of Technology
+**Research Assistant** - [Chalmers University of Technology](https://www.chalmers.se/)
 
 
 * Conducted research on the significance of weather stations across Sweden using Python and information theory. Adapted Matlab packages to Python for data analysis and optimization purposes.
 
 
-**Research Internship** - Université Toulouse-III Paul Sabatier and OMP-IRAP
+**Research Internship** - [Université Toulouse-III Paul Sabatier](https://www.univ-tlse3.fr/) and [OMP-IRAP](https://www.irap.omp.eu/)
 
 
 * Developed an auto-encoder to study the atmospheric composition of exoplanets, enhancing results over traditional PCA methods. Implemented custom loss functions and optimized learning loops using Keras and TensorFlow.
