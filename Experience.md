@@ -1,10 +1,32 @@
 **Research Assistant** - Chalmers University of Technology
 
+*Assessing water observation network settings by hydro-geological sub-sampling of a large data set for Sweden*
 
-* Conducted research on the significance of weather stations across Sweden using Python and information theory. Adapted Matlab packages to Python for data analysis and optimization purposes.
+* This research project involved taking a Matlab package (MIMR) and adapting it for use in Python. The project focused on information theory, aiming to determine the amount of useful information hidden in weather stations around Sweden. The goal is to assess the significance of each station by uncovering the importance behind the data collected. I had to review and take ownership of all Matlab codes, adapting them to the SMHI (Swe-
+dish Meteorological and Hydrological Institute) data. Additionally, I took the opportunity to optimize the work that had already been done during the project’s initiation.
 
 
 **Research Internship** - Université Toulouse-III Paul Sabatier and OMP-IRAP
 
+*The use of an auto-encoder for studying the atmospheric composition of exoplanets*
 
-* Developed an auto-encoder to study the atmospheric composition of exoplanets, enhancing results over traditional PCA methods. Implemented custom loss functions and optimized learning loops using Keras and TensorFlow.
+* The main aspect of this internship was to develop an auto-encoder in an attempt to improve upon the results that PCA was able to offer. I had to find the right loss function that corresponded to our needs. To do this, I had to rewrite the entire learning loop of Keras from Tensorflow in Python.
+
+**Research Initiation Project** - Université Toulouse-III Paul Sabatier and CNES
+
+*Contrôle non destructif d’un habitat lunaire afin de localiser les impacts causés par des micrométéorite*
+
+* Study of non-destructive testing and implementation on MatLab to control a future lunar habitat, rover, and satellite. Creation of shearography simulations and some algorithm optimization (segmentation)
+
+**Research Initiation Project** - Université Toulouse-III Paul Sabatier and IMT
+
+*À la découverte de la dynamique des gaz*
+
+* Study of a simple model of gas dynamics with numerical simulations, to highlight future problems. Theoretical analysis and application of numerical approximation schemes of differential equations with partials derivatives.
+
+
+**Internship (personal initiative)** - Université Toulouse-III Paul Sabatier and GET
+
+*Méthode de co-registration d’un semi de points et d’une grille*
+
+* Co-registration of GPS data on a satellite image, with optimization of calculations in C ++ and Java language
