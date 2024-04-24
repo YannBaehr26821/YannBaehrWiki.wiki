@@ -1,4 +1,4 @@
-[Home](https://github.com/YannBaehr26821/YannBaehrWiki/wiki/Yann-Baehr) > Experience
+[Home](https://github.com/YannBaehr26821/YannBaehrWiki/wiki) > Experience
 
 **Master of Science 2 SIA2** - Université Toulouse-III Paul Sabatier (2022 - 2023)
 
