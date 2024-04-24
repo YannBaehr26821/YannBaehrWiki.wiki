@@ -1,4 +1,4 @@
-[Home](https://github.com/YannBaehr26821/YannBaehrWiki/wiki/Yann-Baehr) > Experience
+[Home](https://github.com/YannBaehr26821/YannBaehrWiki/wiki) > Experience
 
 **Research Assistant** - Chalmers University of Technology (2024)
 
