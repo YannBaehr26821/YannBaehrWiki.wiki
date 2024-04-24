@@ -18,7 +18,7 @@ A passionate Data Scientist with a background in Remote Sensing, Satellite Image
 
 * Developed an auto-encoder to study the atmospheric composition of exoplanets, enhancing results over traditional PCA methods. Implemented custom loss functions and optimized learning loops using Keras and TensorFlow.
 
-## Education
+## [Education](https://github.com/YannBaehr26821/YannBaehrWiki/wiki/Education)
 **Master of Science 2** - Université Toulouse-III Paul Sabatier
 
 
