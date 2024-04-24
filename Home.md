@@ -2,24 +2,38 @@ Welcome to YannBaehrWiki!
 
 ![NGC_7635](https://github.com/YannBaehr26821/YannBaehrWiki/assets/152595478/f17d8b4f-85a5-4f74-bcb7-903bd2898470)
 
-I'm Yann,\\ A passionate Data Scientist with a background in Remote Sensing and Satellite Imagery. I'm currently working as a Research Assistant at Chalmers University of Technology in Gothenburg, Sweden, where I focus on assessing water observation network settings using hydro-geological sub-sampling techniques.
+I'm Yann, 
+
+A passionate Data Scientist with a background in Remote Sensing and Satellite Imagery. I'm currently working as a Research Assistant at Chalmers University of Technology in Gothenburg, Sweden, where I focus on assessing water observation network settings using hydro-geological sub-sampling techniques.
 
 ## Experience
 **Research Assistant** - Chalmers University of Technology
-Conducted research on the significance of weather stations across Sweden using Python and information theory.
-Adapted Matlab packages to Python for data analysis and optimization purposes.
-Research Internship - Université Toulouse-III Paul Sabatier and OMP-IRAP
-Developed an auto-encoder to study the atmospheric composition of exoplanets, enhancing results over traditional PCA methods.
-Implemented custom loss functions and optimized learning loops using Keras and TensorFlow.
+
+
+* Conducted research on the significance of weather stations across Sweden using Python and information theory. Adapted Matlab packages to Python for data analysis and optimization purposes.
+
+
+**Research Internship** - Université Toulouse-III Paul Sabatier and OMP-IRAP
+
+
+* Developed an auto-encoder to study the atmospheric composition of exoplanets, enhancing results over traditional PCA methods. Implemented custom loss functions and optimized learning loops using Keras and TensorFlow.
 
 ## Education
-Master of Science 2 - Université Toulouse-III Paul Sabatier
-Specialized in Signal, Image Processing, and Machine Learning, with a major focus on satellite imagery.
-Bachelor of Science in Mathematics - Université Toulouse-III Paul Sabatier
-Explored pure mathematics and prepared for the "agrégation" exam.
+**Master of Science 2** - Université Toulouse-III Paul Sabatier
+
+
+* Specialized in Signal, Image Processing, and Machine Learning, with a major focus on satellite imagery.
+
+
+**Bachelor of Science in Mathematics** - Université Toulouse-III Paul Sabatier
+
+
+* Explored pure mathematics and prepared for the "agrégation" exam.
 
 ## Skills
 **Technical**: Proficient in Keras, TensorFlow, PyTorch, C, C++, Python, Matlab, LaTeX, Qt, and Java.
+
+
 **Qualities**: Autonomous, Dynamic, Meticulous, Effective.
 
 ## Interests
