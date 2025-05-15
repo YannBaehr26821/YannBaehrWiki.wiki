@@ -4,8 +4,7 @@
 
 *Assessing water observation network settings by hydro-geological sub-sampling of a large data set for Sweden*
 
-* This research project involved taking a Matlab package (MIMR) and adapting it for use in Python. The project focused on information theory, aiming to determine the amount of useful information hidden in weather stations around Sweden. The goal is to assess the significance of each station by uncovering the importance behind the data collected. I had to review and take ownership of all Matlab codes, adapting them to the SMHI (Swe-
-dish Meteorological and Hydrological Institute) data. Additionally, I took the opportunity to optimize the work that had already been done during the project’s initiation.
+* This research project involved taking a Matlab package (MIMR) and adapting it for use in Python. The project focused on information theory, aiming to determine the amount of useful information hidden in weather stations around Sweden. The goal is to assess the significance of each station by uncovering the importance behind the data collected. I had to review and take ownership of all Matlab codes, adapting them to the SMHI (Swedish Meteorological and Hydrological Institute) data. Additionally, I took the opportunity to optimize the work that had already been done during the project’s initiation.
 
 
 **Research Internship** - Université Toulouse-III Paul Sabatier and OMP-IRAP (2023)
